@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        #contenedor {
+            display: flex;
+            justify-content: space-between;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            /*align-items: como alineación vertical
+            center: se centra verticalmente
+            flex-start: arriba
+            flex-end: abajo
+            stretch: ocupa todo el alto del contenedor
+            */
+            align-items: stretch;
+            /*
+            flex-wrap: wrap permite romperse en líneas
+            */
+            flex-wrap: wrap;
+        }
+        .hijo {
+            background-color: pink;
+            border: 2px dotted red;
+        }
+        #h1 {
+            width: 100%;
+        }
+        #h2, #h3 {
+            width: 50%;
+        }
+        header {
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(https://okdiario.com/img/2023/12/12/talleres-mecanicos.jpg);
+            background-size: cover;
+        }
+        #sombra {
+            color: white;
+            text-shadow: 2px 2px 0px black;
+        }
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+        nav a:active {
+            font-weight: bold;
+            color: greenyellow;
+        }
+
+        #contenedor-quienes-somos {
+            display: flex;
+            border: 2px solid brown;
+            justify-content: space-around;
+        }
+        #texto-quienes-somos, #imagen-quienes-somos {
+            width: 40%;
+        }
+        .titulo {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            text-shadow: 2px 2px 2px red;
+            color: orangered;
+            font-size: 2em;
+            padding: 10px;
+        }
+
+        #nuestros-clientes {
+            background-color: antiquewhite;
+        }
+        section {
+            padding: 10px;
+        }
+        #contenedor-nuestros-clientes {
+            display: flex;
+            border: 2px solid brown;
+            justify-content: space-around;
+        }
+        .cliente img {
+            width: 33%;
+            border-radius: 50%;
+        }
+        .cliente {
+            box-shadow: 3px 3px 3px black;
+            width: 25%;
+            background-color: white;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .cliente p {
+            font-style: italic;
+        }
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+
+        footer{
+            display: flex;
+            background-color: lightcoral;
+            padding: 30px;
+            justify-content: space-around;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        footer div{
+            width: 30%;
+        }
+        footer div h2{
+            text-align: center;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        footer a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #nuestros-servicios {
+            background-color: antiquewhite;
+        }
+        
+        #contenedor-nuestros-servicios {
+            display: flex;
+            border: 2px solid green;
+            padding: 10px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .servicio {
+            width: 30%;
+            border: 2px solid blue;
+            text-align: center;
+        }
+        .servicio img {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 id="sombra">Talleres Bosco</h1>
+    </header>
+    <nav>
+        <a class="item-menu" href="#quienes-somos">
+            Quienes somos
+        </a>
+         <a class="item-menu" href="#donde-estamos">
+            Dónde estamos
+        </a>
+         <a class="item-menu" href="#">
+            Qué hacemos
+         </a>
+         <a class="item-menu" href="#">
+            Contacto
+         </a>
+    </nav>
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+            <p id="texto-quienes-somos">
+                Somos una empresa de Alcázar fundada en 1995 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam, molestias similique! Odio itaque dolore at ex, quibusdam sed, dolor necessitatibus sint optio libero veniam dolorum qui perferendis earum culpa ea!
+            </p>
+            <img id="imagen-quienes-somos" src="https://servitechapp.com/wp-content/uploads/2023/03/MECANICOS-TALLER-1080x675.jpg" alt="">
+        </div>
+    </section>
+    <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros clientes
+        </h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="images/cliente.jpeg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+            <div class="cliente">
+                <img src="images/cliente.jpeg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+            <div class="cliente">
+                <img src="images/cliente.jpeg" alt="">
+                <p>Son los mejores y más baratos</p>
+            </div>
+        </div>
+    </section>
+    <section id="donde-estamos">
+        <h1 class="titulo">
+            Dónde estamos
+        </h1>
+        <div id="contenedor-donde-estamos">
+            <div id="texto-donde-estamos">
+                 <p>
+                    Estamos en Avda de los institutos S/N 
+                </p>
+                <p>
+                    13600 Alcázar de San Juan
+                </p>
+                <p>
+                    Ciudad Real (España)
+                </p>
+            </div>
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d485.61145782109173!2d-3.2218882852669375!3d39.391538412902456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765355091820!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></iframe>
+        </div>
+    </section>
+    <section id="nuestros-servicios">
+        <h1 class="titulo">
+            Nuestros Servicios
+        </h1>
+        <div id="contenedor-nuestros-servicios">
+            <div class="servicio">
+                <p>Equilibrado de Ruedas</p>
+                <img src="https://www.rodi.es/blog/wp-content/uploads/2017/02/equilibrado-neumatico-coche-rodi.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Cambio de aceite</p>
+                <img src="https://chilebaterias.com/wp-content/uploads/2024/01/istock-1325588832.jpg_1548795821-1024x768.webp" alt="">
+            </div>
+            <div class="servicio">
+                <p>Chapa y pintura</p>
+                <img src="https://www.regueira.com/privado/subido/chapa_pintura.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Repuesto</p>
+                <img src="https://thumbs.dreamstime.com/b/piezas-de-repuesto-para-autom%C3%B3viles-o-en-un-fondo-negro-coche-auto-una-ilustraci%C3%B3n-d-288376592.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Cambio de chasis</p>
+                <img src="https://auto-storica.com/wp-content/uploads/2021/03/BodyShell.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Centralitas</p>
+                <img src="https://mundollaves.com/wp-content/uploads/2024/01/reparacion-de-centralitas-de-coche.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div id="redes-sociales">
+            <h2>Redes Sociales</h2>
+            <ul>
+                <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                <li><a href="http://www.twitter.com/talleresbosco">Twitter</a></li>
+                <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+            </ul>
+        </div>
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+            <a href="tel:+676-676676">676-676676</a>
+            </p>
+            <p>
+            <a href="mailto:talleresbosco@gmail.com">email:talleresbosco@gmail.com</a>
+            </p>
+            <p>
+                Dirección: Avda.Los institutos s/n
+            </p>
+        </div>
+        <div id="aviso-legal">
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido está protegido por copyright y es propiedad de Talleres Bosco.</p>
+        </div>
+    </footer>
+</body>
+</html>
